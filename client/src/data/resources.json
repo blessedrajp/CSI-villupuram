@@ -1,0 +1,102 @@
+[
+  {
+    "id": "new-member-guide",
+    "title": "New Member Guide",
+    "description": "A comprehensive guide for new church members including beliefs, ministries, and getting connected.",
+    "type": "pdf",
+    "category": "guides",
+    "size": "2.5 MB",
+    "updatedAt": "March 2024",
+    "downloadUrl": "#"
+  },
+  {
+    "id": "weekly-bulletin",
+    "title": "Weekly Bulletin Template",
+    "description": "Downloadable template for our weekly church bulletin and announcements.",
+    "type": "pdf",
+    "category": "forms",
+    "size": "1.2 MB",
+    "updatedAt": "March 2024",
+    "downloadUrl": "#"
+  },
+  {
+    "id": "bible-study-guide",
+    "title": "Gospel of John Study Guide",
+    "description": "12-week Bible study guide with discussion questions and application points.",
+    "type": "pdf",
+    "category": "studies",
+    "size": "3.1 MB",
+    "updatedAt": "February 2024",
+    "downloadUrl": "#"
+  },
+  {
+    "id": "prayer-request-form",
+    "title": "Prayer Request Form",
+    "description": "Form for submitting prayer requests to our pastoral care team.",
+    "type": "pdf",
+    "category": "forms",
+    "size": "0.8 MB",
+    "updatedAt": "March 2024",
+    "downloadUrl": "#"
+  },
+  {
+    "id": "sermon-series-audio",
+    "title": "Faith Foundations Series",
+    "description": "Complete audio series on building strong foundations for your Christian faith.",
+    "type": "audio",
+    "category": "sermons",
+    "size": "45 MB",
+    "updatedAt": "January 2024",
+    "downloadUrl": "#"
+  },
+  {
+    "id": "children-ministry-curriculum",
+    "title": "Children's Ministry Curriculum",
+    "description": "Age-appropriate lessons and activities for children's Sunday school classes.",
+    "type": "pdf",
+    "category": "guides",
+    "size": "8.7 MB",
+    "updatedAt": "March 2024",
+    "downloadUrl": "#"
+  },
+  {
+    "id": "membership-application",
+    "title": "Church Membership Application",
+    "description": "Application form for those interested in becoming members of CSI Church.",
+    "type": "pdf",
+    "category": "forms",
+    "size": "1.1 MB",
+    "updatedAt": "March 2024",
+    "downloadUrl": "#"
+  },
+  {
+    "id": "recommended-reading",
+    "title": "Recommended Reading List",
+    "description": "Curated list of Christian books for spiritual growth and discipleship.",
+    "type": "pdf",
+    "category": "books",
+    "size": "0.9 MB",
+    "updatedAt": "February 2024",
+    "downloadUrl": "#"
+  },
+  {
+    "id": "youth-devotionals",
+    "title": "Youth Daily Devotionals",
+    "description": "30-day devotional guide specifically designed for teenagers and young adults.",
+    "type": "pdf",
+    "category": "studies",
+    "size": "2.8 MB",
+    "updatedAt": "March 2024",
+    "downloadUrl": "#"
+  },
+  {
+    "id": "worship-songs-audio",
+    "title": "Sunday Worship Songs",
+    "description": "Audio recordings of popular worship songs sung during our Sunday services.",
+    "type": "audio",
+    "category": "sermons",
+    "size": "32 MB",
+    "updatedAt": "March 2024",
+    "downloadUrl": "#"
+  }
+]

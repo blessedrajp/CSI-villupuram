@@ -1,0 +1,72 @@
+[
+  {
+    "id": "worship-1",
+    "title": "Sunday Morning Worship",
+    "description": "Our congregation gathered for Sunday morning worship service",
+    "url": "https://images.unsplash.com/photo-1438032005730-c779502df39b?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&h=400",
+    "category": "worship"
+  },
+  {
+    "id": "community-1",
+    "title": "Community Fellowship",
+    "description": "Church members enjoying fellowship after service",
+    "url": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&h=800",
+    "category": "community"
+  },
+  {
+    "id": "youth-1",
+    "title": "Youth Group Activities",
+    "description": "Young people participating in youth fellowship activities",
+    "url": "https://images.unsplash.com/photo-1517486808906-6ca8b3f04846?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&h=600",
+    "category": "youth"
+  },
+  {
+    "id": "events-1",
+    "title": "Easter Celebration",
+    "description": "Special Easter Sunday celebration with the whole church family",
+    "url": "https://images.unsplash.com/photo-1438032005730-c779502df39b?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&h=900",
+    "category": "events"
+  },
+  {
+    "id": "worship-2",
+    "title": "Choir Performance",
+    "description": "Our church choir leading worship in song",
+    "url": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&h=500",
+    "category": "worship"
+  },
+  {
+    "id": "community-2",
+    "title": "Community Outreach",
+    "description": "Church members serving at the local food bank",
+    "url": "https://images.unsplash.com/photo-1517486808906-6ca8b3f04846?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&h=700",
+    "category": "community"
+  },
+  {
+    "id": "events-2",
+    "title": "Church Picnic",
+    "description": "Annual church picnic bringing families together",
+    "url": "https://images.unsplash.com/photo-1438032005730-c779502df39b?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&h=400",
+    "category": "events"
+  },
+  {
+    "id": "youth-2",
+    "title": "Youth Mission Trip",
+    "description": "Youth group on their annual mission trip",
+    "url": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&h=800",
+    "category": "youth"
+  },
+  {
+    "id": "worship-3",
+    "title": "Baptism Service",
+    "description": "New believers being baptized in our baptismal",
+    "url": "https://images.unsplash.com/photo-1517486808906-6ca8b3f04846?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&h=600",
+    "category": "worship"
+  },
+  {
+    "id": "community-3",
+    "title": "Seniors Fellowship",
+    "description": "Our senior members gathering for fellowship and prayer",
+    "url": "https://images.unsplash.com/photo-1438032005730-c779502df39b?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&h=750",
+    "category": "community"
+  }
+]

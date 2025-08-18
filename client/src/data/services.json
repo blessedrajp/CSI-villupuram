@@ -1,0 +1,32 @@
+[
+  {
+    "day": "Sunday",
+    "name": "Morning Worship",
+    "time": "9:00 AM",
+    "description": "Traditional worship service with communion"
+  },
+  {
+    "day": "Sunday",
+    "name": "Sunday School",
+    "time": "10:30 AM",
+    "description": "Bible study for all ages"
+  },
+  {
+    "day": "Sunday",
+    "name": "Evening Service",
+    "time": "6:00 PM",
+    "description": "Contemporary worship and prayer"
+  },
+  {
+    "day": "Wednesday",
+    "name": "Bible Study",
+    "time": "7:00 PM",
+    "description": "Midweek Bible study and prayer meeting"
+  },
+  {
+    "day": "Friday",
+    "name": "Youth Fellowship",
+    "time": "7:00 PM",
+    "description": "Youth group activities and discipleship"
+  }
+]

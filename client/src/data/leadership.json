@@ -1,0 +1,44 @@
+[
+  {
+    "id": "pastor-david",
+    "name": "Pastor David Thompson",
+    "role": "Senior Pastor",
+    "image": "https://images.unsplash.com/photo-1560250097-0b93528c311a?ixlib=rb-4.0.3&auto=format&fit=crop&w=200&h=200",
+    "bio": "Pastor David has been leading our congregation for over 15 years with a heart for biblical teaching and community outreach."
+  },
+  {
+    "id": "pastor-sarah",
+    "name": "Pastor Sarah Williams",
+    "role": "Associate Pastor",
+    "image": "https://images.unsplash.com/photo-1438761681033-6461ffad8d80?ixlib=rb-4.0.3&auto=format&fit=crop&w=200&h=200",
+    "bio": "Pastor Sarah oversees our youth and family ministries, bringing energy and passion to connecting with the next generation."
+  },
+  {
+    "id": "michael-rodriguez",
+    "name": "Michael Rodriguez",
+    "role": "Worship Leader",
+    "image": "https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?ixlib=rb-4.0.3&auto=format&fit=crop&w=200&h=200",
+    "bio": "Michael leads our worship team with a heart for creating meaningful worship experiences that draw people closer to God."
+  },
+  {
+    "id": "elder-mary",
+    "name": "Elder Mary Johnson",
+    "role": "Church Elder",
+    "image": "https://images.unsplash.com/photo-1544005313-94ddf0286df2?ixlib=rb-4.0.3&auto=format&fit=crop&w=200&h=200",
+    "bio": "Elder Mary provides wise counsel and spiritual guidance, serving our community with decades of faithful service."
+  },
+  {
+    "id": "james-chen",
+    "name": "James Chen",
+    "role": "Church Administrator",
+    "image": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?ixlib=rb-4.0.3&auto=format&fit=crop&w=200&h=200",
+    "bio": "James manages our church operations and coordinates our various ministries with excellence and attention to detail."
+  },
+  {
+    "id": "lisa-anderson",
+    "name": "Lisa Anderson",
+    "role": "Children's Director",
+    "image": "https://images.unsplash.com/photo-1543269664-76bc2b12d09d?ixlib=rb-4.0.3&auto=format&fit=crop&w=200&h=200",
+    "bio": "Lisa brings joy and creativity to our children's ministry, helping young hearts discover God's love through fun and engaging programs."
+  }
+]

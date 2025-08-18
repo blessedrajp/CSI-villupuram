@@ -1,0 +1,47 @@
+[
+  {
+    "id": "easter-2024",
+    "title": "Easter Sunday Celebration",
+    "description": "Join us for a special Easter service celebrating the resurrection of Jesus Christ. Special music, children's program, and fellowship meal to follow.",
+    "date": "2024-04-09",
+    "time": "9:00 AM - 12:00 PM",
+    "location": "Main Sanctuary",
+    "category": "worship"
+  },
+  {
+    "id": "outreach-april",
+    "title": "Community Outreach Day",
+    "description": "Join our volunteer team as we serve the local community with free meals, clothing distribution, and health screenings.",
+    "date": "2024-04-15",
+    "time": "10:00 AM - 3:00 PM",
+    "location": "Community Center",
+    "category": "community"
+  },
+  {
+    "id": "youth-retreat",
+    "title": "Youth Retreat Weekend",
+    "description": "A weekend retreat for teens and young adults featuring worship, outdoor activities, and fellowship opportunities.",
+    "date": "2024-04-22",
+    "time": "Friday 6PM - Sunday 4PM",
+    "location": "Mountain Retreat Center",
+    "category": "youth"
+  },
+  {
+    "id": "mothers-day",
+    "title": "Mother's Day Brunch",
+    "description": "Special celebration honoring mothers with a delicious brunch and meaningful worship service.",
+    "date": "2024-05-12",
+    "time": "10:00 AM - 1:00 PM",
+    "location": "Fellowship Hall",
+    "category": "worship"
+  },
+  {
+    "id": "vacation-bible-school",
+    "title": "Vacation Bible School",
+    "description": "A week-long program for children featuring Bible stories, games, crafts, and music.",
+    "date": "2024-06-10",
+    "time": "9:00 AM - 12:00 PM",
+    "location": "Children's Ministry Center",
+    "category": "youth"
+  }
+]

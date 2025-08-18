@@ -1,0 +1,62 @@
+[
+  {
+    "id": "walking-in-faith",
+    "title": "Walking in Faith",
+    "description": "Discover what it means to trust God completely and walk in faith even when we can't see the path ahead.",
+    "date": "March 26, 2024",
+    "category": "Sunday",
+    "pastor": "Pastor David Thompson",
+    "thumbnailUrl": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&h=250",
+    "videoUrl": "https://www.youtube.com/watch?v=example1"
+  },
+  {
+    "id": "purpose-and-passion",
+    "title": "Purpose and Passion",
+    "description": "Finding your God-given purpose and pursuing it with passion and dedication.",
+    "date": "March 22, 2024",
+    "category": "Youth",
+    "pastor": "Pastor Sarah Williams",
+    "thumbnailUrl": "https://images.unsplash.com/photo-1438032005730-c779502df39b?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&h=250",
+    "videoUrl": "https://www.youtube.com/watch?v=example2"
+  },
+  {
+    "id": "grace-and-forgiveness",
+    "title": "Grace and Forgiveness",
+    "description": "Understanding the depth of God's grace and our call to forgive others as we have been forgiven.",
+    "date": "March 19, 2024",
+    "category": "Sunday",
+    "pastor": "Pastor David Thompson",
+    "thumbnailUrl": "https://images.unsplash.com/photo-1517486808906-6ca8b3f04846?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&h=250",
+    "videoUrl": null
+  },
+  {
+    "id": "easter-hope",
+    "title": "The Hope of Easter",
+    "description": "Celebrating the resurrection of Jesus Christ and the hope it brings to our lives.",
+    "date": "March 31, 2024",
+    "category": "Special",
+    "pastor": "Pastor David Thompson",
+    "thumbnailUrl": "https://images.unsplash.com/photo-1438032005730-c779502df39b?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&h=250",
+    "videoUrl": "https://www.youtube.com/watch?v=example3"
+  },
+  {
+    "id": "youth-leadership",
+    "title": "Leading with Integrity",
+    "description": "How young people can lead with integrity and make a positive impact in their communities.",
+    "date": "March 15, 2024",
+    "category": "Youth",
+    "pastor": "Pastor Sarah Williams",
+    "thumbnailUrl": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&h=250",
+    "videoUrl": null
+  },
+  {
+    "id": "servant-heart",
+    "title": "The Heart of a Servant",
+    "description": "Learning from Jesus' example of servant leadership and how to serve others with humility.",
+    "date": "March 12, 2024",
+    "category": "Sunday",
+    "pastor": "Pastor David Thompson",
+    "thumbnailUrl": "https://images.unsplash.com/photo-1517486808906-6ca8b3f04846?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&h=250",
+    "videoUrl": "https://www.youtube.com/watch?v=example4"
+  }
+]

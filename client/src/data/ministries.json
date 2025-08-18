@@ -1,0 +1,38 @@
+[
+  {
+    "id": "children",
+    "name": "Children's Ministry",
+    "description": "Fun, age-appropriate programs that help children discover God's love through stories, games, and activities.",
+    "icon": "child_care"
+  },
+  {
+    "id": "youth",
+    "name": "Youth Ministry",
+    "description": "Engaging programs for teens including fellowship, service projects, and spiritual growth opportunities.",
+    "icon": "groups"
+  },
+  {
+    "id": "adult",
+    "name": "Adult Fellowship",
+    "description": "Small groups, Bible studies, and fellowship opportunities for adults to grow together in faith.",
+    "icon": "people"
+  },
+  {
+    "id": "women",
+    "name": "Women's Ministry",
+    "description": "Supporting women through Bible study, prayer groups, and community service activities.",
+    "icon": "favorite"
+  },
+  {
+    "id": "men",
+    "name": "Men's Ministry",
+    "description": "Building brotherhood through fellowship, service projects, and spiritual accountability.",
+    "icon": "handyman"
+  },
+  {
+    "id": "seniors",
+    "name": "Senior Ministry",
+    "description": "Honoring our seniors with fellowship, pastoral care, and opportunities to share their wisdom.",
+    "icon": "elderly"
+  }
+]
