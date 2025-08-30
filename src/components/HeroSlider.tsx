@@ -1,17 +1,19 @@
 import { useState, useEffect } from "react";
 import { Button } from "@/components/ui/button";
 import { Link } from "wouter";
+import hero1 from "../assets/hero1.jpg"
+import hero2 from "../assets/hero2.jpg"
 
 const slides = [
   {
     id: 1,
-    image: "https://images.unsplash.com/photo-1438032005730-c779502df39b?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&h=1080",
+    image: hero1,
     title: "Welcome to CSI Church",
     subtitle: "A community of faith, hope, and love. Join us as we grow together in Christ's grace.",
   },
   {
     id: 2,
-    image: "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&h=1080",
+    image: hero2,
     title: "Experience God's Love",
     subtitle: "Discover your place in God's family through worship, fellowship, and service.",
   },
@@ -61,7 +63,7 @@ export default function HeroSlider() {
             <Link href="/live">
               <Button 
                 variant="outline" 
-                className="border-2 border-white text-white px-8 py-4 rounded-lg font-semibold hover:bg-white hover:text-primary text-lg"
+                className="border-2 border-white text-green px-8 py-4 rounded-lg font-semibold hover:bg-white hover:text-primary text-lg"
               >
                 Watch Live
               </Button>

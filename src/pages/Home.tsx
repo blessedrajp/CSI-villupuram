@@ -3,6 +3,7 @@ import SectionHeader from "@/components/SectionHeader";
 import InfoCard from "@/components/InfoCard";
 import { Clock, Users, Calendar } from "lucide-react";
 import { Link } from "wouter";
+import hero2 from "../assets/hero2.jpg"
 
 export default function Home() {
   return (
@@ -102,7 +103,7 @@ export default function Home() {
             
             <div className="relative">
               <img 
-                src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=600" 
+                src={hero2} 
                 alt="Church community fellowship" 
                 className="rounded-xl shadow-lg w-full h-auto"
               />

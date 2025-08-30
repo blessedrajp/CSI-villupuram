@@ -1,5 +1,6 @@
 import SectionHeader from "@/components/SectionHeader";
 import { Button } from "@/components/ui/button";
+import hero2 from "../assets/hero2.jpg"
 
 export default function About() {
   return (
@@ -49,7 +50,7 @@ export default function About() {
           
           <div>
             <img 
-              src="https://images.unsplash.com/photo-1438032005730-c779502df39b?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=600" 
+              src={hero2} 
               alt="Church sanctuary during worship" 
               className="rounded-xl shadow-lg w-full h-auto"
             />
